@@ -1,6 +1,6 @@
 # Departures
 
-Your agents as flights on an airport split-flap board: **BOARDING** when one needs you, **EN ROUTE** while it works, **LANDED** when it's done. Click a flight to open its agent.
+The whole window becomes a departures hall: your agents as flights on a split-flap board, **BOARDING** when one needs you, **EN ROUTE** while it works, **LANDED** when it's done. Click a flight to open its agent.
 
 ![Coral Terminal on Departures](preview.png)
 
@@ -15,23 +15,23 @@ Coral checks it and shows a card before anything is added. **Undo** takes it out
 
 ## What it does
 
-- Every letter sits on its own tile with a seam, like a real flap board.
-- Up to five flights, the ones that need you first. Each shows its code ("Claude 1" is CL 01), what it's on, its branch as the gate, and its status.
-- BOARDING blinks, and stays still when Reduce Motion is on.
-- Beside the board, the agent to attend next, in large type.
+- A full-height board down the left, every letter on its own tile with a seam, like a real flap board. Ten lines, always: your flights first, the rest blank.
+- Each flight shows its code ("Claude 1" is CL 01), what it's on, and its status. BOARDING sits on lit tiles.
+- At the foot of the board, the agent to attend next, in large type.
+- A jet bridge over the terminal in place of Coral's own row: the gate (its branch), the agent, its status, and Chat / Terminal and Changes.
+- Its own bar along the top with the board's totals. Coral's sidebar and top bar are gone; Coral's search, needs-you and tab strip stay.
 - Click a flight to open that agent.
-- Coral's sidebar, search and needs-you stay on screen.
 
 ## What's inside
 
-- `layouts/departures.json`: the board across the top, Coral's sidebar, search and needs-you, and a framed terminal.
+- `layouts/departures.json`: the bar, the board, Coral's search, needs-you and tab strip, and the framed terminal with its jet bridge.
 - `themes/departures.json`: a warm black terminal with an amber cursor.
-- `mods/departures/`: one mod that draws the board.
+- `mods/departures/`: one mod that draws the bar, the board and the jet bridge.
 - `RECIPE.md`: the brief an agent can rebuild it from with an empty folder.
 
 ## What it can do
 
-Nothing but draw, and open an agent you click. It reads the agents and project Coral gives every view, and runs no command, reads no file and uses no network.
+Nothing but draw, open an agent you click, and switch a tab between Chat and Terminal or show its changes from the jet bridge. It reads the agents and project Coral gives every view, and runs no command, reads no file and uses no network.
 
 ## Make one like it
 

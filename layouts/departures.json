@@ -1,18 +1,22 @@
 {
   "name": "departures", "api": 2,
   "title": "Departures",
-  "root": { "id": "root", "type": "column", "theme": "departures", "background": "#0b0c0e",
-            "padding": 0, "gap": 0, "terminal_padding": [12, 10], "children": [
-    { "id": "board", "type": "block", "size": { "px": 236 },
-      "content": { "mod": "departures", "props": { "role": "board" } } },
-    { "id": "body", "type": "row", "padding": [0, 8], "gap": 8, "children": [
-      { "id": "sidebar", "type": "block", "size": { "px": 248 }, "content": "coral/sidebar" },
-      { "id": "work", "type": "column", "gap": 6, "children": [
-        { "id": "bar", "type": "row", "size": { "px": 34 }, "gap": 8, "resizable": false, "children": [
-          { "id": "search", "type": "block", "content": "coral/search" },
-          { "id": "needs", "type": "block", "size": { "px": 64 }, "content": "coral/needs-you" } ] },
+  "root": { "id": "root", "type": "column", "theme": "departures", "ui_font": "Helvetica Neue",
+            "background": { "gradient": ["#121315", "#0a0a0b"], "angle": 180 },
+            "padding": 0, "gap": 0, "terminal_padding": [14, 10], "children": [
+    { "id": "bar", "type": "row", "size": { "px": 44 }, "padding": [0, 12], "gap": 10, "resizable": false, "children": [
+      { "id": "title", "type": "block", "content": { "mod": "departures", "props": { "role": "title" } } },
+      { "id": "search", "type": "block", "size": { "px": 220 }, "content": "coral/search" },
+      { "id": "needs", "type": "block", "size": { "px": 64 }, "content": "coral/needs-you" } ] },
+    { "id": "body", "type": "row", "padding": [0, 10], "gap": 10, "children": [
+      { "id": "board", "type": "block", "size": { "px": 548 }, "radius": 10, "background": "#0b0c0e",
+        "border": { "width": 1, "color": "#24262b" },
+        "content": { "mod": "departures", "props": { "role": "board" } } },
+      { "id": "bridge", "type": "column", "gap": 8, "children": [
+        { "id": "gates", "type": "block", "size": { "px": 36 }, "content": "coral/tab-strip" },
         { "id": "main", "type": "block", "content": "coral/canvas",
-          "pane": { "gap": 6, "radius": 8, "border": { "width": 1, "color": "#2a2b2f" },
-                    "focus": { "width": 1, "color": "#e9e3d3" }, "lone": true } } ] } ] } ] },
-  "sidebar": ["coral/project-header", "coral/new-agent", "coral/overview", "coral/tabs", "coral/projects"]
+          "pane": { "gap": 8, "radius": 10, "background": "#101113", "border": { "width": 1, "color": "#24262b" },
+                    "focus": { "width": 1, "color": "#e9e3d3" }, "lone": true,
+                    "header": { "content": { "mod": "departures", "props": { "role": "header" } }, "height": 40,
+                                "position": "top", "reveal": "always" } } } ] } ] } ] }
 }
