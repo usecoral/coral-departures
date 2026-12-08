@@ -1,0 +1,18 @@
+{
+  "name": "departures", "api": 2,
+  "title": "Departures",
+  "root": { "id": "root", "type": "column", "theme": "departures", "background": "#0b0c0e",
+            "padding": 0, "gap": 0, "terminal_padding": [12, 10], "children": [
+    { "id": "board", "type": "block", "size": { "px": 236 },
+      "content": { "mod": "departures", "props": { "role": "board" } } },
+    { "id": "body", "type": "row", "padding": [0, 8], "gap": 8, "children": [
+      { "id": "sidebar", "type": "block", "size": { "px": 248 }, "content": "coral/sidebar" },
+      { "id": "work", "type": "column", "gap": 6, "children": [
+        { "id": "bar", "type": "row", "size": { "px": 34 }, "gap": 8, "resizable": false, "children": [
+          { "id": "search", "type": "block", "content": "coral/search" },
+          { "id": "needs", "type": "block", "size": { "px": 64 }, "content": "coral/needs-you" } ] },
+        { "id": "main", "type": "block", "content": "coral/canvas",
+          "pane": { "gap": 6, "radius": 8, "border": { "width": 1, "color": "#2a2b2f" },
+                    "focus": { "width": 1, "color": "#e9e3d3" }, "lone": true } } ] } ] } ] },
+  "sidebar": ["coral/project-header", "coral/new-agent", "coral/overview", "coral/tabs", "coral/projects"]
+}
